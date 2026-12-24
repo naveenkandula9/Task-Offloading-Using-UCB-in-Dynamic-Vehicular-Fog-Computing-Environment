@@ -1,0 +1,12 @@
+<configuration>
+    <input>
+        <net-file value="Traffic.net.xml"/>
+        <route-files value="fixed_arrival_lambda5.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+        <step-length value="1"/>
+    </time>
+</configuration>
